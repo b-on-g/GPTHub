@@ -1,6 +1,6 @@
 {
   "name": "bog_GPTHub_app",
-  "version": "0.0.20261226135727",
+  "version": "0.0.20261227141252",
   "exports": {
     "node": {
       "import": "./node.mjs",
